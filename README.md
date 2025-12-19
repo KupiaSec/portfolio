@@ -54,6 +54,7 @@ KupiaSec is a distinguished smart contract audit firm verified through public co
 |Sherlock|Exactly Protocol Update|Jul 25, 2024|[🥈](https://audits.sherlock.xyz/contests/396?filter=results)|
 |Code4rena|Size|Jul 2, 2024|[🥈](https://code4rena.com/audits/2024-06-size#top)|
 |Sherlock|Seismic Finance|Mar 25, 2024|[🥈](https://audits.sherlock.xyz/contests/272/leaderboard)|
+|Cantina|Avon-contracts|Oct 28, 2025|[🥉](https://cantina.xyz/competitions/708eecf5-a6a0-46c1-a949-277f7408decc/leaderboard)|
 |Cantina|pike-tapio-monorepo|Jul 15, 2025|[🥉](https://cantina.xyz/competitions/a0806644-7d91-457a-a08d-aee2db73f352/leaderboard)|
 |Code4rena|Kinetiq|Apr 17, 2025|[🥉](https://code4rena.com/audits/2025-04-kinetiq)|
 |Cantina|Napier Finance / napier-v2|Feb 11, 2025|[🥉](https://cantina.xyz/competitions/58cd719b-9004-4eca-a113-41d1691c0711/leaderboard)|
@@ -77,6 +78,11 @@ Note: _All reports herein are published with the consent of our clients._
 
 | Protocol                                    | Date       | Report                                                                           |
 |---------------------------------------------|------------|----------------------------------------------------------------------------------|
+| [M-0-Limit order]() | Dec 8, 2025 | [Sherlock Collab Audit]() |
+| [Highway]() | Nov 24, 2025 | [Sherlock Collab Audit]() |
+| [Theoriq]() | Nov 10, 2025 | [Sherlock Collab Audit]() |
+| [WCM]() | Oct 28, 2025 | [Sherlock Collab Audit]() |
+| [Sodax]() | Oct 27, 2025 | [Sherlock Collab Audit]() |
 | [Valahalla]() | Oct 4, 2025 | [Sherlock Collab Audit]() |
 | [Meteora]() | Sep 29, 2025 | [Sherlock Collab Audit]() |
 | [Fungible]() | Sep 19, 2025 | [Sherlock Collab Audit]() |
